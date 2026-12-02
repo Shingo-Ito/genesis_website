@@ -1,7 +1,7 @@
 ---
 title: "GENESIS Related Publications"
 excerpt: "GENESIS has been widely used by many people."
-last_modified_at: 2026-10-28T14:00:00+09:00
+last_modified_at: 2026-12-03T00:05:00+09:00
 layout: single
 classes: wide
 toc: false
@@ -10,6 +10,22 @@ sidebar:
 ---
 
 ## 2026
+
+- Simulated Annealing for Reduced-Particle Representations of Large Multi-Domain Protein Dynamics  
+Chigusa Kobayashi, Yuji Sugita  
+[*J. Chem. Inf. Model.* (2026).](https://doi.org/10.1021/acs.jcim.6c02758)
+
+- Dynamic Glycan Shielding and Site-Specific Surface Modulation of Erythropoietin  
+Tomoaki Yagi, Haeri Im, Song-Ho Chong, Yuji Sugita  
+[*JACS Au* (2026).](https://doi.org/10.1021/jacsau.6c01438)
+
+- Implementation of SPICA/pSPICA Coarse-Grained Models in GENESIS for Large-Scale Molecular Dynamics Simulations  
+Jaewoon Jung, Ryo Urano, Yangyang Zhang, Yusuke Miyazaki, Wataru Shinoda, Yuji Sugita  
+[*J. Chem. Theory Comput.* (2026).](https://doi.org/10.1021/acs.jctc.6c01657)
+
+- gREST-ABMD: A general enhanced-sampling framework for free-energy calculations across QM/MM, coarse-grained, and all-atom models  
+Shingo Ito, Hiraku Oshima, Hisashi Ishida, Hidetoshi Kono, Yuji Sugita  
+[*J. Chem. Phys.* **165**, 20, 205103 (2026).](https://doi.org/10.1063/5.0349820)
 
 - Optimized M-SHAKE Constraint Implementations for GPU-Accelerated Molecular Dynamics: Balancing Precision and Performance Across Architectures  
 Jaewoon Jung, Diego Ugarte La Torre, Chigusa Kobayashi, Katsuhisa Ozaki, Yuji Sugita  
