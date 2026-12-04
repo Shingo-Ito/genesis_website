@@ -16,6 +16,7 @@ or earlier is distributed under [the GNU General Public License version
 
 - **[Version 2.2](/releases/genesis_version_2.2/)**
     - Version 2.2.0 (Oct. 21, 2026)
+    - Version 2.2.1 (Dec. 03, 2026)
 - **[Version 2.1](/releases/genesis_version_2.1/)**
     - Version 2.1.6 (Nov. 07, 2025)
     - Version 2.1.5 (Feb. 17, 2025)
