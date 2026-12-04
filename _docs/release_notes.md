@@ -1,7 +1,7 @@
 ---
 title: "GENESIS Release Notes"
 excerpt: "Release notes of different GENESIS versions."
-last_modified_at: 2025-05-20T11:59:26+09:00
+last_modified_at: 2026-12-04T11:59:26+09:00
 layout: single
 toc: false
 sidebar:
